@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="en" class="bg-[#f2f4f6]"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Roblox - Robux Packages &amp; Store</title>
+    <meta name="description" content="Authentic replica of Roblox Robux Packages and Plus Subscriptions mobile app interface with real interactive purchasing, balance updates, and FAQ accordion.">
+    <meta name="theme-color" content="#0a0d12">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Monkey Hub">
+    <meta property="og:title" content="Roblox - Robux Packages &amp; Store">
+    <meta property="og:description" content="Authentic replica of Roblox Robux Packages and Plus Subscriptions mobile app interface with real interactive purchasing, balance updates, and FAQ accordion.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="favicon.ico">
+    <link rel="icon" type="image/png" sizes="192x192" href="pwa-192x192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="_external/fonts.googleapis.com/css2_29d3f14.css" rel="stylesheet">
+    <script type="module" crossorigin="" src="assets/index-DFtGYYPZ.js"></script>
+    <link rel="stylesheet" crossorigin="" href="assets/index-DliIcUc2.css">
+  <link rel="manifest" href="manifest.webmanifest"></head>
+  <body class="bg-[#f2f4f6] text-[#11161d] antialiased select-none min-h-screen">
+    <div id="root" class="min-h-screen bg-[#f2f4f6]"></div>
+  
+
+
+</body></html>
